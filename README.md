@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Pritam Nath Dipta: cybersecurity, AI security, software QA, networking and cloud">
+<img src="assets/banner.svg" width="100%" alt="Pritam Nath Dipta: cybersecurity, AI security, software QA, networking and cloud">
 
 ### Cybersecurity and software QA professional
 
@@ -10,11 +10,11 @@ I'm based in Chattogram, Bangladesh, and hold a BSc in Computer Science and Engi
 
 ## Expertise
 
-<img src="assets/skills.svg" width="100%" alt="Cybersecurity: penetration testing, Burp Suite, OWASP ZAP. AI security: malware, deepfake and IoT threat detection. Software QA: test cases, bug reports, Selenium. Networking: MikroTik, Cisco, Linux. Cloud: Microsoft Azure Essentials.">
+<img src="assets/expertise.svg" width="100%" alt="Cybersecurity: penetration testing, Burp Suite, OWASP ZAP. AI security: malware, deepfake and IoT threat detection. Software QA: test cases, bug reports, Selenium. Networking: MikroTik, Cisco, Linux. Cloud: Microsoft Azure Essentials.">
 
 ## Experience in numbers
 
-<img src="assets/numbers.svg" width="100%" alt="700+ students trained, 60+ test cases run, 8+ security assessments, 5 research papers">
+<img src="assets/experience.svg" width="100%" alt="700+ students trained, 60+ test cases run, 8+ security assessments, 5 research papers">
 
 ## Projects
 
